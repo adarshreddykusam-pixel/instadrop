@@ -1,0 +1,5 @@
+{
+  "name": "InstaDrop",
+  "description": "An AirDrop-inspired web experience for sharing files with AI-enhanced captions and integrated social identity.",
+  "requestFramePermissions": []
+}
